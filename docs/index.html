@@ -222,6 +222,7 @@ robolint audit --from-file datasets.txt --out audit</code></pre>
           <h3>Caveats</h3>
           <p>Thresholds are judgment calls, so findings are a starting point for review, not a verdict. This is one snapshot of 18 datasets, not a survey of all robot data. If you maintain one of these datasets and think a finding is wrong, please <a href="https://github.com/maxmccutcheon59/robolint/issues" rel="noopener noreferrer" target="_blank">open an issue</a>.</p>
           <p><a href="https://github.com/maxmccutcheon59/robolint/blob/main/AUDIT.md" rel="noopener noreferrer" target="_blank">Read the full audit write-up (AUDIT.md) →</a></p>
+          <p>A second audit of 47 datasets re-checked 8 of these. Together, the two audits cover 57 different datasets and 14,580 episodes.</p>
           <p><a href="https://huggingface.co/spaces/maxmccutcheon59/robolint" rel="noopener noreferrer" target="_blank">Browse every finding per dataset on the Space →</a></p>
         </article>
       </div>
@@ -232,10 +233,10 @@ robolint audit --from-file datasets.txt --out audit</code></pre>
     <div class="wrap">
       <p class="kicker">Install &amp; quickstart</p>
       <h2 id="qs-h">From install to first report</h2>
-      <p class="section-lede">Requires Python 3.10+. robolint installs from GitHub (it isn't on PyPI yet).</p>
+      <p class="section-lede">Requires Python 3.10+. robolint is on <a href="https://pypi.org/project/robolint/" rel="noopener noreferrer" target="_blank">PyPI</a>.</p>
       <div class="codeblock">
         <span class="label">Install everything (Hub downloads + camera checks)</span>
-<pre data-copy><code>pip install "robolint[all] @ git+https://github.com/maxmccutcheon59/robolint.git"</code></pre>
+<pre data-copy><code>pip install "robolint[all]"</code></pre>
       </div>
       <ul class="opts" aria-label="Install options">
         <li><code>robolint</code>local datasets</li>
@@ -300,7 +301,7 @@ for f in result.findings:
       <div>
         <p class="kicker">Work with me</p>
         <h2 id="pilot-h">Request a paid pilot</h2>
-        <p class="section-lede">robolint is built by one person, Max McCutcheon. If your team trains on its own robot data and wants a closer look than the open-source tool gives you, I'm offering paid pilots. This is a new offer: there are no pilot customers yet, and each pilot is scoped with you by email.</p>
+        <p class="section-lede">robolint is built by Max McCutcheon, founder of Eidran. If your team trains on its own robot data and wants a closer look than the open-source tool gives you, I'm offering paid pilots. This is a new offer, and each pilot is scoped with you by email.</p>
         <h3>A pilot could include</h3>
         <ol>
           <li>Running robolint over your datasets, public or private, including camera checks.</li>
@@ -314,8 +315,8 @@ for f in result.findings:
         <h3>Start with an email</h3>
         <p>Tell me about your robot, your dataset size, and what you're training. Scope, timeline, how data gets shared, and price are all agreed by email before any work starts.</p>
         <p><strong>Pricing:</strong> scoped by email.</p>
-        <a class="btn primary" href="mailto:MaxMcCutcheon1@outlook.com?subject=robolint%20pilot">Request a paid pilot</a>
-        <p class="fine">MaxMcCutcheon1@outlook.com. Just want a quick look? The <a href="https://huggingface.co/spaces/maxmccutcheon59/robolint" rel="noopener noreferrer" target="_blank">Space</a> checks any public LeRobot dataset in your browser (experimental; no camera checks).</p>
+        <a class="btn primary" href="mailto:max@eidran.com?subject=robolint%20pilot">Request a paid pilot</a>
+        <p class="fine">max@eidran.com. Just want a quick look? The <a href="https://huggingface.co/spaces/maxmccutcheon59/robolint" rel="noopener noreferrer" target="_blank">Space</a> checks any public LeRobot dataset in your browser (experimental; no camera checks).</p>
       </aside>
     </div>
   </section>
@@ -326,7 +327,7 @@ for f in result.findings:
     <div class="foot-grid">
       <div>
         <a class="brand" href="#top"><img src="favicon.svg" alt="" width="28" height="28">robolint</a>
-        <p>Built by Max McCutcheon.<br>Pre-revenue · open source.</p>
+        <p>An open-source project from <a href="https://eidran.com" rel="noopener noreferrer" target="_blank">Eidran</a>, built by Max McCutcheon.</p>
         <p>robolint is released under the <a href="https://github.com/maxmccutcheon59/robolint/blob/main/LICENSE" rel="noopener noreferrer" target="_blank">MIT License</a>. © 2026 Max McCutcheon.</p>
       </div>
       <nav aria-label="Project links">
@@ -341,14 +342,14 @@ for f in result.findings:
       <nav aria-label="Contact">
         <h2>Contact</h2>
         <ul>
-          <li><a href="mailto:MaxMcCutcheon1@outlook.com?subject=robolint%20pilot">MaxMcCutcheon1@outlook.com</a></li>
+          <li><a href="mailto:max@eidran.com?subject=robolint%20pilot">max@eidran.com</a></li>
           <li><a href="https://x.com/Max_McCutcheon1" rel="noopener noreferrer" target="_blank">X: @Max_McCutcheon1</a></li>
           <li>Security reports: email above</li>
         </ul>
       </nav>
     </div>
     <div class="privacy" id="privacy">
-      <p><span class="draft">DRAFT</span><strong>Privacy:</strong> this site collects nothing. It uses no cookies, analytics, trackers, forms, or third-party scripts or fonts. If you email, your message goes to Max's inbox and is used only to reply to you. The host serving the page may keep standard server logs.</p>
+      <p><strong>Privacy:</strong> this site collects nothing. It uses no cookies, analytics, trackers, forms, or third-party scripts or fonts. If you email, your message goes to Max's inbox and is used only to reply to you. The host serving the page may keep standard server logs.</p>
     </div>
   </div>
 </footer>
