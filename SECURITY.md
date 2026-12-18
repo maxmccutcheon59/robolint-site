@@ -1,6 +1,6 @@
 # Security
 
-Report vulnerabilities to MaxMcCutcheon1@outlook.com. Please include steps to reproduce. Expect an acknowledgement within a few days.
+Report vulnerabilities to max@eidran.com. Please include steps to reproduce. Expect an acknowledgement within a few days.
 
 ## Scope
 Static site: no backend, no forms, no cookies, no analytics, no third-party scripts or fonts.
